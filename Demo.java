@@ -23,7 +23,7 @@ class Student {
         return this.number;
     }
         public int getAge() {
-        return this.age;
+        return 24;
     }
 }
 
