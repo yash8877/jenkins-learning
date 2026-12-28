@@ -9,6 +9,7 @@ class Student {
     private String rollNum;
     private String name;
     private int number;
+    private int age;
 
     public String getRollNum() {
         return this.rollNum;
@@ -21,6 +22,9 @@ class Student {
     public int getNumber() {
         return this.number;
     }
+        public int getAge() {
+        return this.age;
+    }
 }
 
 public class Demo {
@@ -30,6 +34,7 @@ public class Demo {
         System.out.println("The name of student is: " + s1.getName());
         System.out.println("The roll number of student is: " + s1.getRollNum());
         System.out.println("The contact number of student is: " + s1.getNumber());
+        System.out.println("The age of student is: " + s1.getAge());
         System.out.println("==================================");
 
     }
