@@ -1,6 +1,0 @@
-INDEX VERSION 1.4+C:\Users\yash5\Desktop\UserManagementSystem\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
-365668419.index
-3006094525.index
-1278778380.index
-2324994805.index
-1889867037.index
