@@ -361,7 +361,7 @@
     <nav aria-label="Main navigation">
       <a href="#learn">Learning Path</a>
       <a href="#pipeline">Pipeline</a>
-      <a href="#resources">Resources</a>
+      <a href="resources.jsp">Resources</a>
     </nav>
   </header>
 
